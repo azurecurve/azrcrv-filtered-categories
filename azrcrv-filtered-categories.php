@@ -3,7 +3,7 @@
  * ------------------------------------------------------------------------------
  * Plugin Name:		Filtered Categories
  * Description:		Creates a new filterable Categories sidebar widget.
- * Version:			2.0.3
+ * Version:			2.0.4
  * Requires CP:		1.0
  * Requires PHP:	8.2
  * Author:			azurecurve
